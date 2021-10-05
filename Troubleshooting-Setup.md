@@ -23,7 +23,7 @@ Successfully installed certifi-2021.5.30 charset-normalizer-2.0.6 idna-3.2 pytho
 
 When I attempt to run the test_setup.py program I'm met with the following import error:
 
-` freewilly: /Users/williamblack/Desktop/freewillyMBA/Coding/notion/notion-api-course [git:main] 
+` ANON: /Users/ANON/Desktop/freewillyMBA/Coding/notion/notion-api-course [git:main] 
 🌚 >>python test_setup.py
 Traceback (most recent call last):
   File "test_setup.py", line 1, in <module>
